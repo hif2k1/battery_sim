@@ -1,0 +1,251 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Cet appareil est déjà configuré."
+    },
+    "error": {
+      "invalid_input": "Saisie invalide"
+    },
+    "flow_title": "Configurer une nouvelle batterie simulée",
+    "step": {
+      "user": {
+        "title": "Sélectionner la batterie",
+        "data": {
+          "battery": "Modèle de batterie"
+        },
+        "description": "Sélectionnez dans la liste un modèle de batterie à simuler, ou choisissez « Custom » pour en créer un."
+      },
+      "custom": {
+        "title": "Batterie personnalisée",
+        "data": {
+          "unique_name": "Nom unique",
+          "size_kwh": "Capacité de la batterie en kWh",
+          "max_discharge_rate_kw": "Puissance de décharge maximale en kW",
+          "max_charge_rate_kw": "Puissance de charge maximale en kW",
+          "discharge_efficiency": "Rendement ou courbe de décharge (p. ex. 0.95 ou 0:0.9, 5:0.95)",
+          "charge_efficiency": "Rendement ou courbe de charge (p. ex. 0.95 ou 0:0.9, 5:0.95)",
+          "rated_battery_cycles": "Nombre de cycles nominal de la batterie",
+          "end_of_life_degradation": "Capacité en fin de vie (0 à 1)",
+          "update_frequency": "Fréquence de mise à jour en secondes",
+          "solar_energy_sensor": "Capteur d'énergie solaire",
+          "nominal_inverter_power_kw": "Puissance nominale de l'onduleur en kW",
+          "minimum_user_selectable_soc": "SOC minimal sélectionnable par l'utilisateur (0 à 1)"
+        },
+        "description": "Définissez les caractéristiques de la batterie. Les rendements peuvent être saisis sous forme d'une valeur unique ou de paires puissance/rendement telles que 0:0.9, 5:0.95. Le capteur d'énergie solaire facultatif limite la charge à l'énergie solaire produite pendant chaque intervalle de mise à jour. Pensez à publier les caractéristiques de la batterie que vous simulez sur notre GitHub afin que nous puissions l'ajouter à la liste de modèles."
+      },
+      "meter_menu": {
+        "title": "Ajouter des compteurs",
+        "menu_options": {
+          "add_import_meter": "Ajouter un compteur d'importation (mesure l'énergie qui arrive du réseau vers la maison)",
+          "add_export_meter": "Ajouter un compteur d'exportation (mesure l'énergie qui repart de la maison vers le réseau)",
+          "all_done": "Terminé"
+        },
+        "description": "Au moins un compteur d'importation et un compteur d'exportation sont requis. Les compteurs qui mesurent directement la production solaire ne doivent pas être ajoutés."
+      },
+      "tariff_menu": {
+        "title": "Sélectionner le type de tarif",
+        "menu_options": {
+          "no_tariff_info": "Aucun tarif pour ce compteur",
+          "fixed_tariff": "Une valeur fixe constante pour le tarif",
+          "tariff_sensor": "Un capteur qui contient la valeur d'un tarif variable dans le temps"
+        },
+        "description": ""
+      },
+      "add_import_meter": {
+        "title": "Ajouter un compteur d'importation à la batterie",
+        "data": {
+          "sensor_id": "Capteur de compteur d'énergie"
+        },
+        "description": "Sélectionner le capteur du compteur"
+      },
+      "add_export_meter": {
+        "title": "Ajouter un compteur d'exportation à la batterie",
+        "data": {
+          "sensor_id": "Capteur de compteur d'énergie"
+        },
+        "description": "Sélectionner le capteur du compteur"
+      },
+      "fixed_tariff": {
+        "title": "Ajouter les détails du tarif fixe",
+        "data": {
+          "fixed_tariff": "Valeur du tarif fixe (le cas échéant)"
+        },
+        "description": ""
+      },
+      "tariff_sensor": {
+        "title": "Ajouter les détails du capteur de tarif",
+        "data": {
+          "tariff_sensor": "Capteur qui indique le tarif actuel (le cas échéant)"
+        },
+        "description": ""
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options de la batterie",
+        "description": "Sélectionner les paramètres à modifier",
+        "menu_options": {
+          "main_params": "Paramètres principaux",
+          "input_sensors": "Modifier les compteurs/capteurs",
+          "delete_leftover_entities": "Supprimer les entités résiduelles et les appareils vides",
+          "show_config": "Afficher la configuration actuelle",
+          "all_done": "Terminé"
+        }
+      },
+      "main_params": {
+        "title": "Options principales de la batterie",
+        "description": "Paramètres principaux",
+        "data": {
+          "size_kwh": "Capacité de la batterie en kWh",
+          "max_discharge_rate_kw": "Puissance de décharge maximale en kW",
+          "max_charge_rate_kw": "Puissance de charge maximale en kW",
+          "discharge_efficiency": "Rendement ou courbe de décharge (p. ex. 0.95 ou 0:0.9, 5:0.95)",
+          "charge_efficiency": "Rendement ou courbe de charge (p. ex. 0.95 ou 0:0.9, 5:0.95)",
+          "rated_battery_cycles": "Nombre de cycles nominal de la batterie",
+          "end_of_life_degradation": "Capacité en fin de vie (0 à 1)",
+          "update_frequency": "Fréquence de mise à jour en secondes",
+          "solar_energy_sensor": "Capteur d'énergie solaire",
+          "nominal_inverter_power_kw": "Puissance nominale de l'onduleur en kW",
+          "minimum_user_selectable_soc": "SOC minimal sélectionnable par l'utilisateur (0 à 1)"
+        }
+      },
+      "input_sensors": {
+        "title": "Modifier les compteurs/capteurs",
+        "menu_options": {
+          "add_import_meter": "Ajouter un compteur d'importation (mesure l'énergie qui arrive du réseau vers la maison)",
+          "add_export_meter": "Ajouter un compteur d'exportation (mesure l'énergie qui part de la maison vers le réseau)",
+          "edit_input_tariff": "Modifier les détails du tarif d'un compteur",
+          "delete_input": "Supprimer un compteur"
+        },
+        "description": "Au moins un compteur d'importation et un compteur d'exportation sont requis. Les compteurs qui mesurent directement la production solaire ne doivent pas être utilisés."
+      },
+      "tariff_menu": {
+        "title": "Sélectionner le type de tarif",
+        "menu_options": {
+          "no_tariff_info": "Aucun tarif pour ce compteur",
+          "fixed_tariff": "Un prix fixe constant pour le tarif",
+          "tariff_sensor": "Un capteur qui représente la valeur d'un tarif variable dans le temps"
+        },
+        "description": ""
+      },
+      "add_import_meter": {
+        "title": "Ajouter un compteur d'importation à la batterie",
+        "data": {
+          "sensor_id": "Capteur de compteur d'énergie"
+        },
+        "description": "Sélectionner le capteur du compteur"
+      },
+      "add_export_meter": {
+        "title": "Ajouter un compteur d'exportation à la batterie",
+        "data": {
+          "sensor_id": "Capteur de compteur d'énergie"
+        },
+        "description": "Sélectionner le capteur du compteur"
+      },
+      "delete_input": {
+        "title": "Sélectionner le compteur à supprimer",
+        "data": {
+          "input_list": "Capteur du compteur"
+        },
+        "description": ""
+      },
+      "edit_input_tariff": {
+        "title": "Sélectionner le compteur dont modifier le tarif",
+        "data": {
+          "input_list": "Capteur du compteur"
+        },
+        "description": ""
+      },
+      "fixed_tariff": {
+        "title": "Ajouter un tarif fixe",
+        "data": {
+          "fixed_tariff": "Valeur du tarif fixe"
+        },
+        "description": ""
+      },
+      "tariff_sensor": {
+        "title": "Ajouter un capteur de tarif",
+        "data": {
+          "tariff_sensor": "Capteur qui indique le tarif actuel"
+        },
+        "description": ""
+      },
+      "delete_leftover_entities": {
+        "title": "Supprimer les entités résiduelles et les appareils vides",
+        "description": "Supprime les entités Battery Sim obsolètes qui sont toujours enregistrées pour cette batterie mais qui ne sont plus utilisées par les paramètres actuels. Ensuite, les appareils de batterie restés sans entités sont également supprimés.",
+        "data": {}
+      },
+      "show_config": {
+        "title": "Configuration actuelle",
+        "description": "Copiez le texte ci-dessous pour l'inclure dans un rapport de problème ou pour vérifier vos paramètres. L'envoi de ce formulaire ne modifie rien.",
+        "data": {
+          "config": "Configuration"
+        }
+      }
+    }
+  },
+  "services": {
+    "set_battery_charge_state": {
+      "name": "Définir la charge de la batterie",
+      "description": "Définir l'état de charge d'une batterie simulée donnée",
+      "fields": {
+        "device_id": {
+          "name": "Appareil batterie cible",
+          "description": "Appareil dont définir la charge de la batterie"
+        },
+        "charge_state": {
+          "name": "État de charge",
+          "description": "Valeur de la charge en kWh"
+        }
+      }
+    },
+    "set_battery_cycles": {
+      "name": "Définir les cycles de la batterie",
+      "description": "Définir les cycles simulés d'un appareil batterie donné",
+      "fields": {
+        "device_id": {
+          "name": "Appareil batterie cible",
+          "description": "Appareil dont définir les cycles de batterie"
+        },
+        "battery_cycles": {
+          "name": "Cycles de la batterie",
+          "description": "Nombre de cycles à appliquer"
+        }
+      }
+    },
+    "get_efficiency": {
+      "name": "Obtenir le rendement",
+      "description": "Renvoie le rendement de charge ou de décharge configuré pour une batterie simulée donnée à un niveau de puissance donné.",
+      "fields": {
+        "device_id": {
+          "name": "Appareil batterie cible",
+          "description": "Appareil dont la courbe de rendement configurée doit être utilisée."
+        },
+        "efficiency_type": {
+          "name": "Type de rendement",
+          "description": "Indique s'il faut utiliser la courbe de rendement de charge ou de décharge."
+        },
+        "power_level": {
+          "name": "Niveau de puissance",
+          "description": "Niveau de puissance en kW pour lequel le rendement doit être calculé."
+        }
+      }
+    },
+    "set_stored_energy_value": {
+      "name": "Définir la valeur de l'énergie stockée",
+      "description": "Définir la valeur monétaire totale actuelle attribuée à l'énergie stockée dans une batterie simulée donnée",
+      "fields": {
+        "device_id": {
+          "name": "Appareil batterie cible",
+          "description": "Appareil dont définir la valeur de l'énergie stockée"
+        },
+        "stored_energy_value": {
+          "name": "Valeur de l'énergie stockée",
+          "description": "Valeur monétaire totale actuellement attribuée à l'énergie stockée dans la batterie"
+        }
+      }
+    }
+  }
+}
