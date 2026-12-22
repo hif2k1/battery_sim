@@ -13,7 +13,7 @@
         "data": {
           "battery": "Batterijmodel"
         },
-        "description": "Selecteer een batterijmodel om te simuleren uit de lijst of kies Aangepast om er zelf een te maken."
+        "description": "Selecteer een batterijmodel om te simuleren uit de lijst of kies 'Custom' om er zelf een te maken."
       },
       "custom": {
         "title": "Aangepaste batterij",
