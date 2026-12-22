@@ -1,1 +1,5 @@
-pytest-homeassistant-custom-component==0.13.354
+# Install the library versions Home Assistant itself was released with, so new
+# releases of its dependencies can't break the tests. Change both lines
+# together: the plugin version decides which Home Assistant version is tested.
+-c https://raw.githubusercontent.com/home-assistant/core/2026.10.4/homeassistant/package_constraints.txt
+pytest-homeassistant-custom-component==0.13.375
