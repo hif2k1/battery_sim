@@ -29,7 +29,7 @@ from custom_components.battery_sim.const import (
     PERCENTAGE_ENERGY_IMPORT_SAVED,
 )
 
-from pytest_homeassistant_custom_component.common import mock_restore_cache
+from pytest_homeassistant.common import mock_restore_cache
 
 from .common import (
     AVERAGE_VALUE_SENSOR_ID,

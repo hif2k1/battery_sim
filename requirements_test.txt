@@ -1,5 +1,5 @@
-# Install the library versions Home Assistant itself was released with, so new
-# releases of its dependencies can't break the tests. Change both lines
-# together: the plugin version decides which Home Assistant version is tested.
--c https://raw.githubusercontent.com/home-assistant/core/2026.10.4/homeassistant/package_constraints.txt
-pytest-homeassistant-custom-component==0.13.375
+# Home Assistant's official test package. Its version is the Home Assistant
+# version tested. The bluetooth extra pins the libraries (such as habluetooth)
+# that Home Assistant itself was released with.
+pytest-homeassistant[bluetooth]==2026.12.3
+pytest-cov==7.1.0

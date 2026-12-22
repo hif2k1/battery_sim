@@ -1,7 +1,7 @@
 """Tests for the battery_sim select platform."""
 from homeassistant.core import State
 
-from pytest_homeassistant_custom_component.common import mock_restore_cache
+from pytest_homeassistant.common import mock_restore_cache
 
 from custom_components.battery_sim.const import (
     DEFAULT_MODE,
