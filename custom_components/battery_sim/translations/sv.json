@@ -13,7 +13,7 @@
         "data": {
           "battery": "Batterimodell"
         },
-        "description": "Välj en batterimodell att simulera från listan eller välj Anpassad för att skapa en ny."
+        "description": "Välj en batterimodell att simulera från listan eller välj 'Custom' för att skapa en ny."
       },
       "custom": {
         "title": "Anpassat batteri",

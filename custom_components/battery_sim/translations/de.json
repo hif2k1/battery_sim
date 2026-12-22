@@ -13,7 +13,7 @@
         "data": {
           "battery": "Batteriemodell"
         },
-        "description": "Wähle ein zu simulierendes Batteriemodell aus der Liste oder wähle 'Benutzerdefiniert', um eines zu erstellen."
+        "description": "Wähle ein zu simulierendes Batteriemodell aus der Liste oder wähle 'Custom', um eines zu erstellen."
       },
       "custom": {
         "title": "Benutzerdefinierte Batterie",
