@@ -49,7 +49,7 @@ from custom_components.battery_sim.const import (
     TARIFF_TYPE,
 )
 
-from pytest_homeassistant_custom_component.common import async_fire_time_changed
+from pytest_homeassistant.common import async_fire_time_changed
 
 from .common import (
     EXPORT_SENSOR_ID,

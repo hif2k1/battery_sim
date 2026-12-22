@@ -35,7 +35,7 @@ from custom_components.battery_sim.const import (
     TARIFF_TYPE,
 )
 
-from pytest_homeassistant_custom_component.common import MockConfigEntry
+from pytest_homeassistant.common import MockConfigEntry
 
 from .common import (
     EXPORT_SENSOR_ID,
