@@ -1,1 +1,4 @@
 pytest-homeassistant-custom-component==0.13.354
+# Pulled in unpinned by Home Assistant; newer majors break the test plugin.
+# Keep in step with homeassistant/package_constraints.txt when bumping the above.
+habluetooth==6.26.5
