@@ -37,7 +37,7 @@
         "title": "Ajouter des compteurs",
         "menu_options": {
           "add_import_meter": "Ajouter un compteur d'importation (mesure l'énergie qui arrive du réseau vers la maison)",
-          "add_export_meter": "Ajouter un compteur d'exportation (mesure l'énergie qui repart de la maison vers le réseau)",
+          "add_export_meter": "Ajouter un compteur d'exportation (mesure l'énergie qui part de la maison vers le réseau)",
           "all_done": "Terminé"
         },
         "description": "Au moins un compteur d'importation et un compteur d'exportation sont requis. Les compteurs qui mesurent directement la production solaire ne doivent pas être ajoutés."
@@ -46,7 +46,7 @@
         "title": "Sélectionner le type de tarif",
         "menu_options": {
           "no_tariff_info": "Aucun tarif pour ce compteur",
-          "fixed_tariff": "Une valeur fixe constante pour le tarif",
+          "fixed_tariff": "Une valeur fixe pour le tarif",
           "tariff_sensor": "Un capteur qui contient la valeur d'un tarif variable dans le temps"
         },
         "description": ""
@@ -54,14 +54,14 @@
       "add_import_meter": {
         "title": "Ajouter un compteur d'importation à la batterie",
         "data": {
-          "sensor_id": "Capteur de compteur d'énergie"
+          "sensor_id": "Capteur du compteur d'énergie"
         },
         "description": "Sélectionner le capteur du compteur"
       },
       "add_export_meter": {
         "title": "Ajouter un compteur d'exportation à la batterie",
         "data": {
-          "sensor_id": "Capteur de compteur d'énergie"
+          "sensor_id": "Capteur du compteur d'énergie"
         },
         "description": "Sélectionner le capteur du compteur"
       },
@@ -125,7 +125,7 @@
         "title": "Sélectionner le type de tarif",
         "menu_options": {
           "no_tariff_info": "Aucun tarif pour ce compteur",
-          "fixed_tariff": "Un prix fixe constant pour le tarif",
+          "fixed_tariff": "Un prix fixe pour le tarif",
           "tariff_sensor": "Un capteur qui représente la valeur d'un tarif variable dans le temps"
         },
         "description": ""
@@ -133,14 +133,14 @@
       "add_import_meter": {
         "title": "Ajouter un compteur d'importation à la batterie",
         "data": {
-          "sensor_id": "Capteur de compteur d'énergie"
+          "sensor_id": "Capteur du compteur d'énergie"
         },
         "description": "Sélectionner le capteur du compteur"
       },
       "add_export_meter": {
         "title": "Ajouter un compteur d'exportation à la batterie",
         "data": {
-          "sensor_id": "Capteur de compteur d'énergie"
+          "sensor_id": "Capteur du compteur d'énergie"
         },
         "description": "Sélectionner le capteur du compteur"
       },
@@ -193,7 +193,7 @@
       "fields": {
         "device_id": {
           "name": "Appareil batterie cible",
-          "description": "Appareil dont définir la charge de la batterie"
+          "description": "Appareil dont il faut définir la charge de la batterie"
         },
         "charge_state": {
           "name": "État de charge",
@@ -207,7 +207,7 @@
       "fields": {
         "device_id": {
           "name": "Appareil batterie cible",
-          "description": "Appareil dont définir les cycles de batterie"
+          "description": "Appareil dont il faut définir les cycles de batterie"
         },
         "battery_cycles": {
           "name": "Cycles de la batterie",
@@ -239,7 +239,7 @@
       "fields": {
         "device_id": {
           "name": "Appareil batterie cible",
-          "description": "Appareil dont définir la valeur de l'énergie stockée"
+          "description": "Appareil dont il faut définir la valeur de l'énergie stockée"
         },
         "stored_energy_value": {
           "name": "Valeur de l'énergie stockée",
